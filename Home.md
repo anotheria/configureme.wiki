@@ -87,23 +87,23 @@ Now since your business is running well, it's time to become a global player and
 *pricing.json*
 ```json
 {
-    price: 3.57,
-    currency: "$",
+    "price": 3.57,
+    "currency": "$",
      
-    europe: {
+    "europe": {
         //many european countries have euro as currency
-        currency: "€",
-        uk:{
-            price: 2.29,
-            currency: "£",
+        "currency": "€",
+        "uk":{
+            "price": 2.29,
+            "currency": "£"
         },
          
-        de: {
-            price: 3.00,
+        "de": {
+            "price": 3.00,
         },
          
-        at: {
-            price: 3.50,
+        "at": {
+            "price": 3.50,
         },
           
     },
@@ -114,9 +114,11 @@ Done? Almost. Now you simply have to tell the program in which environment its e
 `java -Dconfigureme.defaultEnvironment=europe_uk pricing.ShowPrice`
 The output will be as expected:
 > Please pay 2.29 £
-Explicitly specifying the environment
+
+### Explicitly specifying the environment
 Now that your BigPack business is flourishing you don't need to work anymore and spent time with things that matter. You even gave away the pricing policy to a high ranked manager in your conglomerate. However, for the sake of good old times you want to check the sales and prices from time to time. But doing it with the method from last paragraph is rather uncomfortable, since you have to travel to the target country to check the price in it. Fortunately for you ConfigureMe offers a possibility to specify execution environment explicitly:
-ShowPrice.java
+*ShowPrice.java*
+```java
 public class ShowPrice {
     public static void main(String a[]){
         showPriceIn("USA", GlobalEnvironment.INSTANCE);
@@ -131,32 +133,40 @@ public class ShowPrice {
         System.out.println("Price in "+description+" is "+pricing.getProductPrice());
     }
 }
+```
 When you are starting the program now it prints the prices in all branches, leaving you enough time for your other projects:
-Price in USA is 3.57 $
-Price in United Kingdom is 2.29 £
-Price in Germany is 3.0 €
-Price in Austria is 3.5 €
-Configuring the whole class.
+>Price in USA is 3.57 $
+>Price in United Kingdom is 2.29 £
+>Price in Germany is 3.0 €
+>Price in Austria is 3.5 €
+
+### Configuring the whole class.
 Finally you may ask (and actually people asked (smile)), if all fields in the class, as in the above example, are configureable, why they all must be annotated? They don't. In fact you can add a parameter to the ConfigureMe annotation telling it, that all fields are configureable:
-Pricing.java
+*Pricing.java*
+```java
 ...
 @ConfigureMe (allfields=true)
 public class Pricing {
     private String currency;
     private float price;
 ...
+```
 If you run this program now, you will see that the results are exactly the same as in previous version.
-Using ConfigureMe within a Spring Projekt
-This is quite easy. ConfigureMe has Spring support allready included, just use the org.configureme.spring.ConfigureSpringBeans class and add all SpringBeans that should be configure as constructor argument.
+
+### Using ConfigureMe within a Spring Projekt
+This is quite easy. ConfigureMe has Spring support already included, just use the `org.configureme.spring.ConfigureSpringBeans` class and add all SpringBeans that should be configure as constructor argument.
 For example when using the default environment:
+```xml
 applicationContext.xml
 <bean id="pricing" class="Pricing" />
  
 <bean class="org.configureme.spring.ConfigureSpringBeans">
     <constructor-arg ref="pricing" />
 </bean>
+```
 you can also specify the a environment which should be used when adding a DynamicEnvironment as first constructor argument.
-applicationContext.xml
+*applicationContext.xml*
+```xml
 <bean id="pricing" class="Pricing" />
  
 <bean class="org.configureme.spring.ConfigureSpringBeans">
@@ -168,3 +178,4 @@ applicationContext.xml
     </constructor-arg>
     <constructor-arg ref="pricing" />
 </bean>
+```
