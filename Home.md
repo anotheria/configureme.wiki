@@ -135,10 +135,12 @@ public class ShowPrice {
 }
 ```
 When you are starting the program now it prints the prices in all branches, leaving you enough time for your other projects:
->Price in USA is 3.57 $
->Price in United Kingdom is 2.29 £
->Price in Germany is 3.0 €
->Price in Austria is 3.5 €
+```
+Price in USA is 3.57 $
+Price in United Kingdom is 2.29 £
+Price in Germany is 3.0 €
+Price in Austria is 3.5 €
+```
 
 ### Configuring the whole class.
 Finally you may ask (and actually people asked (smile)), if all fields in the class, as in the above example, are configureable, why they all must be annotated? They don't. In fact you can add a parameter to the ConfigureMe annotation telling it, that all fields are configureable:
