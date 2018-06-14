@@ -49,7 +49,7 @@ public class Pricing {
     }
 }
 ```
-Our configurable is nothing more than a JavaBean which an additional method: *getProductPrice* which return the price we have to show the customer. Since we are planing to get international pretty soon, we introduced a special field for the currency, to be able to operate in different countries.
+Our configurable is nothing more than a JavaBean which an additional method: *getProductPrice()* which return the price we have to show the customer. Since we are planing to get international pretty soon, we introduced a special field for the currency, to be able to operate in different countries.
 
 ### Creating a configuration file.
 
@@ -62,9 +62,11 @@ Now that we have a configurable we need a configuration.
 }
 ```
 Note that the default name resolution is deduced from the class name, but you can change it by parameterizing the annotation.
-Showing the price
+
+### Showing the price
 Now that we have prepared everything, the first customer can come in. All we need is to add 3 more lines of code:
-ShowPrice.java
+*ShowPrice.java*
+```java
 package pricing;
  
 import org.configureme.ConfigurationManager;
@@ -76,12 +78,14 @@ public class ShowPrice {
         System.out.println("Please pay "+pricing.getProductPrice());
     }
 }
+```
 Once run the output of the program is:
-Please pay 3.57 $
-—
-Changing environment
+> Please pay 3.57 $
+
+### Changing environment
 Now since your business is running well, it's time to become a global player and run international branches. To start with you launch 3 international branches, one in germany, one in austria and one in united kingdom. The only thing you need to change is the config file, you just have to specify the different environments:
-pricing.json
+*pricing.json*
+```json
 {
     price: 3.57,
     currency: "$",
@@ -104,10 +108,12 @@ pricing.json
           
     },
 }
+```
+
 Done? Almost. Now you simply have to tell the program in which environment its executed so it can select the proper configuration. In your branch in united kingdom you will have to run the program with following parameter:
-java -Dconfigureme.defaultEnvironment=europe_uk pricing.ShowPrice
+`java -Dconfigureme.defaultEnvironment=europe_uk pricing.ShowPrice`
 The output will be as expected:
-Please pay 2.29 £
+> Please pay 2.29 £
 Explicitly specifying the environment
 Now that your BigPack business is flourishing you don't need to work anymore and spent time with things that matter. You even gave away the pricing policy to a high ranked manager in your conglomerate. However, for the sake of good old times you want to check the sales and prices from time to time. But doing it with the method from last paragraph is rather uncomfortable, since you have to travel to the target country to check the price in it. Fortunately for you ConfigureMe offers a possibility to specify execution environment explicitly:
 ShowPrice.java
