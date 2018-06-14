@@ -1,6 +1,9 @@
 # Annotations
 
-## List of supported annotatiosn
+***
+
+
+## List of supported annotation
 
 | Annotation | Target |  Parameters |
 | ------------- | ------------- | ----- |
