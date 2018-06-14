@@ -57,8 +57,8 @@ Now that we have a configurable we need a configuration.
 *pricing.json*
 ```json
 {
-    price: 3.57,
-    currency: "$",
+    "price": 3.57,
+    "currency": "$",
 }
 ```
 Note that the default name resolution is deduced from the class name, but you can change it by parameterizing the annotation.
