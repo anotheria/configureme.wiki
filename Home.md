@@ -26,12 +26,12 @@ public class Pricing {
      * The local currency.
      */
     @Configure
-        private String currency;
+    private String currency;
     /**
      * The price of the BigPack in local currency.
      */
     @Configure
-        private float price;
+    private float price;
      
     public void setCurrency(String aCurrency){
         currency = aCurrency;
