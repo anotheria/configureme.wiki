@@ -42,55 +42,21 @@ This example covers all variants of environments using.
         },
     },
 }
-```json
+```
 
 The table below shows what values we will have on what requested environment (levels are delimits by underline ('_') symbol).
 
 | Requested environment | User Property Value | Mail Property Value |
 |:---|:---|:---|
 |<empty> |defuser|defuser@anotheria.net |
-|unknownenv
-
-defuser
-
-defuser@anotheria.net
-
-unknownenv_subenv 
-defuser
-
-defuser@anotheria.net
-
-managers
-
-managers
-
-managers@anotheria.net
-
-managers_bob
-
-managers
-
-managers@anotheria.net
-
-developers
-
-defuser 
-devs@anotheria.net
-
-developers_tom
-
-tom 
-devs@anotheria.net
-
-developers_klark
-
-klark 
-klark@anotheria.net 
-developers_bob
-
-defuser
-
-devs@anotheria.net
+|developers|defuser |devs@anotheria.net|
+|developers_tom|tom |devs@anotheria.net
+|developers_klark|klark |klark@anotheria.net |
+|developers_bob|defuser|devs@anotheria.net|
+|managers|managers|managers@anotheria.net|
+|managers_bob|managers|managers@anotheria.net|
+|unknownenv|defuser|defuser@anotheria.net|
+|unknownenv_subenv |defuser|defuser@anotheria.net
 
 ## Requesting environments
 ### Set environment using system property
