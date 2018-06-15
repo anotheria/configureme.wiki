@@ -27,18 +27,18 @@ This example covers all variants of environments using.
  
     "managers": {
         "user": "managers",
-        "mail": "managers@anotheria.net",
+        "mail": "managers@anotheria.net"
     },
  
     "developers": {
         "mail": "devs@anotheria.net",
  
         "tom": {
-            user: "tom",
+            "user": "tom"
         },
         "klark": {
-            user: "klark",
-            mail: "klark@anotheria.net",
+            "user": "klark",
+            "mail": "klark@anotheria.net"
         },
     },
 }
