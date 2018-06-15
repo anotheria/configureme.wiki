@@ -22,21 +22,21 @@ This example covers all variants of environments using.
 *envexample.json*
 ```json
 {
-    user: "defuser",
-    mail: "defuser@anotheria.net",
+    "user": "defuser",
+    "mail": "defuser@anotheria.net",
  
-    managers: {
-        user: "managers",
-        mail: "managers@anotheria.net",
+    "managers": {
+        "user": "managers",
+        "mail": "managers@anotheria.net",
     },
  
-    developers: {
-        mail: "devs@anotheria.net",
+    "developers": {
+        "mail": "devs@anotheria.net",
  
-        tom: {
+        "tom": {
             user: "tom",
         },
-        klark: {
+        "klark": {
             user: "klark",
             mail: "klark@anotheria.net",
         },
