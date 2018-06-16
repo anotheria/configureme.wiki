@@ -9,7 +9,19 @@ ConfigureMe exposes information about the current configurations via JMX MBeans.
 
 ## MBean class structure
 ### WatchedConfigFiles
-| Field name | Description |
+| Field/Method name | Description |
 |-|-|
 | configNames | set of configuration files names |
+| getConfigNames() | get from ConfigurationSourceRegistry all sourceKeys, convert to set of configuration files names and return it|
+
+### ConfigInfo
+| Field/Method name | Description |
+|-|-|
+| configName | configuration file name |
+|getConfigName()	|return configuration file name|
+|showContent()|	return content of current configuration file|
+|getAttributes()	|return map of attributes, which used by default environment|
+|setAttributeValue(attrName, attrValue)	|set new value for attribute in defaultEnvironment|
+
+
 
