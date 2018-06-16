@@ -8,13 +8,19 @@ ConfigureMe exposes information about the current configurations via JMX MBeans.
 | ConfigInfo | This type of mBean created for each config and contains config file name, map of attributes, which used by default environment. Also contain method, which show config content. |
 
 ## MBean class structure
+
 ### WatchedConfigFiles
+
+
 | Field/Method name | Description |
 |-|-|
 | configNames | set of configuration files names |
 | getConfigNames() | get from ConfigurationSourceRegistry all sourceKeys, convert to set of configuration files names and return it|
 
+
 ### ConfigInfo
+
+
 | Field/Method name | Description |
 |-|-|
 | configName | configuration file name |
