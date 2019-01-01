@@ -6,4 +6,6 @@ ConfigureMe loads configuration from classpath. Usually this means that everythi
 However if you want to specify a separate file directory you can do so, by using the property
 ```org.configureme.configuration-path```
 Example:
-```-Dorg.configureme.configuration-path=/myconfiguration/path```
+```java
+ -Dorg.configureme.configuration-path=/myconfiguration/path
+```
