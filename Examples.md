@@ -76,7 +76,7 @@ String password = MailConfig.getInstance().getPassword();
 ```
 
 
-## Example2: Using *@SetAll*
+## Example 2: Using *@SetAll*
 *@SetAll* annotation allows have every property-value pair in the configuration. Annotated target method have two required string parameters.
 
 ### JSON Config
@@ -278,6 +278,9 @@ Shows the opportunity to use environment (system) property in config file
     },
     "test":{
         "variable": "simple value"
+    },
+    "dev":{
+        "variable": "${testVariable:fallbackValue}"
     },
 }
 ```
