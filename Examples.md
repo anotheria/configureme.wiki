@@ -311,8 +311,8 @@ Shows the opportunity to include one configure file to the another one. In order
         $<includedfile1>
     },
     test:{
-        country: "Ukraine",
-        city: "Kyiv",
+        "country": "Ukraine",
+        "city": "Kyiv",
     },
 }
 First included JSON Config
@@ -364,16 +364,16 @@ Shows the opportunity to use links in file A to attribute, that localed in file 
 *linkedattributes.json*
 ```json
 {
-    live:{
-        street: "Live included street",
-        numbers: [ 7, 6, 5],
+    "live":{
+        "street": "Live included street",
+        "numbers": [ 7, 6, 5],
         @innerOne:{
             innerString:"inner string Live",
         },
     },
-    test:{
-        street: "Test included street",
-        numbers: [ 1, 2, 3],
+    "test":{
+        "street": "Test included street",
+        "numbers": [ 1, 2, 3],
     },
 }
 ```
@@ -413,12 +413,12 @@ Shows the opportunity to use config A in the config B, without visibly (formal) 
 *externalConfig.json*
 ```json
 {
-    externalAttribute: "external",
-    live:{
-        externalAttribute: "external live",
+    "externalAttribute": "external",
+    "live":{
+        "externalAttribute": "external live",
     },
-    test: {
-        externalAttribute: "external test",
+    "test": {
+        "externalAttribute": "external test",
     },
 }
 ```
