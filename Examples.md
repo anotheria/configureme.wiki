@@ -83,9 +83,9 @@ String password = MailConfig.getInstance().getPassword();
 *setall-example-config.json*
 ```json
 {
-    propertyA: 123,
-    propertyB: "valueC",
-    propertyC: "valueC",
+    "propertyA": 123,
+    "propertyB": "valueC",
+    "propertyC": "valueC",
 }
 ```
 ### Configuration Class Implementation
@@ -136,13 +136,13 @@ All of conditions are checked by calling the String methods of the same name on 
 *setif-example-config.json*
 ```javascript
 {
-    url.1 = "http://buy.server.com",
-    url.2 = "http://fun.server.com",
-    url.3 = "http://dev.server.com",
+    "url.1" = "http://buy.server.com",
+    "url.2" = "http://fun.server.com",
+    "url.3" = "http://dev.server.com",
  
-    country.UK = "United Kingdom",
-    country.US = "USA",
-    country.IT = "Italy",
+    "country.UK" = "United Kingdom",
+    "country.US" = "USA",
+    "country.IT" = "Italy",
 }
 ```
 
@@ -399,11 +399,11 @@ Shows the opportunity to use config A in the config B, without visibly (formal) 
 *configurealso.json*
 ```json
 {
-    simple: "global simple",
-    live:{
+    "simple": "global simple",
+    "live":{
         simple: "live simple"
     },
-    test:{
+    "test":{
         simple: "test simple"
     },
 }
