@@ -6,7 +6,7 @@ Please make sure that you checked out
 
 # Getting started with ConfigureMe
 
-To get started with ConfigureMe you need three things. First you need something to configure which we call *configurable*. Than you need something to configure your configurable with, that'll be the *configuration*. And finally you need to ask the *ConfigurationManager* to configure your *configurable* with your *configuration* somewhere in your code.
+To get started with ConfigureMe you need three things. First you need something to configure which we call **configurable**. Than you need something to configure your configurable with, that'll be the **configuration**. And finally you need to ask the **ConfigurationManager** to configure your **configurable** with your **configuration** somewhere in your code.
 
 ## Selling hamburgers
 
@@ -14,7 +14,7 @@ Lets get to the code. Imagine you are opening a fast food restaurant. To make it
 
 ### Creating a configurable
 First of all we need an object to store the prices, our configurable object:
-*Pricing.java*
+**Pricing.java**
 ```java
 package pricing;
  
@@ -55,7 +55,7 @@ Our configurable is nothing more than a JavaBean which an additional method: *ge
 ### Creating a configuration file.
 
 Now that we have a configurable we need a configuration.
-*pricing.json*
+**pricing.json**
 ```json
 {
     "price": 3.57,
@@ -85,7 +85,7 @@ Once run the output of the program is:
 
 ### Changing environment
 Now since your business is running well, it's time to become a global player and run international branches. To start with you launch 3 international branches, one in germany, one in austria and one in united kingdom. The only thing you need to change is the config file, you just have to specify the different environments:
-*pricing.json*
+**pricing.json**
 ```json
 {
     "price": 3.57,
@@ -168,7 +168,7 @@ applicationContext.xml
 </bean>
 ```
 you can also specify the a environment which should be used when adding a DynamicEnvironment as first constructor argument.
-*applicationContext.xml*
+**applicationContext.xml**
 ```xml
 <bean id="pricing" class="Pricing" />
  
