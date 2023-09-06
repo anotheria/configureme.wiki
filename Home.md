@@ -156,7 +156,7 @@ public class Pricing {
 ```
 If you run this program now, you will see that the results are exactly the same as in previous version.
 
-### Using ConfigureMe within a Spring Projekt
+### Using ConfigureMe within a Spring Project
 This is quite easy. ConfigureMe has Spring support already included, just use the `org.configureme.spring.ConfigureSpringBeans` class and add all SpringBeans that should be configure as constructor argument.
 For example when using the default environment:
 ```xml
