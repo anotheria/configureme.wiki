@@ -1,5 +1,8 @@
 # ConfigureMe ChangeLog
 
+## 4.0.0 (2023-12-22)
+* Migration to Java11+ Support (tested with up to Java21)
+
 ## 2.6.0 (2023-09-14)
 * Replace org.json with gson to reduce amount of libraries and unify json handling.
 _Note:_ gson is more strict on proper json validity, so make sure your configuration files are valid json (i.e. no missing quotes, misplaced commas etc).
