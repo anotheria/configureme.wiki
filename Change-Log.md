@@ -1,5 +1,7 @@
 # ConfigureMe ChangeLog
 
+Please note ConfigureMe ChangeLog now lives in [our new documentation  space](https://documentation.anotheria.net/projects/configureme/changelog)!
+
 ## 4.0.0 (2023-12-22)
 * Migration to Java11+ Support (tested with up to Java21)
 * Java 11 is lowest supported version for 4.0.0
