@@ -1,5 +1,5 @@
 
-Please note the documentation for this project now lives in [our new documentation space](https://documentation.anotheria.net/projects/configureme/welcome)!
+**Please note the documentation for this project now lives in [our new documentation space](https://documentation.anotheria.net/projects/configureme/welcome)!**
 
 This is the documentation wiki of the ConfigureMe Project.
 Please make sure that you checked out 
